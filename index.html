@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Quiz</title>
+  <link rel="stylesheet" href="quiz.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="content-wrapper"> 
+
+  <!-- Landing Page -->
+  <div class="landing-page" id="landing-page">
+    <div class="heading"><h1>COSMO-QUIZ</h1></div>
+    <div class="start-container">
+      <h2>Click to Begin the Quiz</h2>
+      <button id="start-btn" class="start-btn">Start Quiz</button>
+    </div>
+  </div>
+
+  <!-- Quiz Page -->
+  <div class="quiz-container" id="quiz-box" style="display: none;">
+    <button id="end-btn" class="end-btn">End Quiz</button> <!-- Added here -->
+    <div id="progress-bar"></div>
+    <h2 id="question">Loading...</h2>
+    <div id="options" class="options"></div>
+    <button class="next-btn" id="next-btn" disabled>Next Question</button>
+  </div>
+
+  <!-- Result Page -->
+  <div id="results" style="display: none;">
+    <h2>Quiz Result</h2>
+    <div class="result-circle">
+      <svg viewBox="0 0 36 36" class="circular-chart">
+        <defs>
+          <linearGradient id="gradient" x1="1" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#8e2de2" />
+            <stop offset="100%" stop-color="#4a00e0" />
+          </linearGradient>
+        </defs>
+
+        <path class="circle-bg" d="M18 2.0845
+          a 15.9155 15.9155 0 0 1 0 31.831
+          a 15.9155 15.9155 0 0 1 0 -31.831" />
+        <path class="circle" stroke="url(#gradient)" stroke-dasharray="0, 100"
+          d="M18 2.0845
+          a 15.9155 15.9155 0 0 1 0 31.831
+          a 15.9155 15.9155 0 0 1 0 -31.831" />
+        <text x="18" y="20.35" class="percentage">0%</text>
+      </svg>
+    </div>
+
+    <button id="restart-btn" class="restart-btn">Restart Quiz</button>
+    <p id="result-text"></p>
+    <div class="reasoning-container"></div>
+  </div>
+
+  <script src="quiz.js"></script>
+  </div>
+   <footer class="footer">
+    <p>© Made by Maria Kousar for the love of cosmic bodies</p>
+  </footer>
+</body>
+</html>
